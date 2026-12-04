@@ -15,7 +15,7 @@ class ProductController extends Controller
         ];
 
         // kita gunakan Eloquent ORM (Model Product dari Modul 8 & 9)
-        $data_product = Product::orderBy('id_product', 'desc')->paginate(10);
+        $data_product = Product::orderBy('id_product', 'desc')->paginate(11);
 
         return view('pages.product.show', [
             'data_toko' => $data_toko,
